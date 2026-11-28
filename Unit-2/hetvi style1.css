@@ -1,0 +1,7 @@
+.contact{
+    color: green;
+}
+
+.contact:hover {
+    background-color: blue;
+}

@@ -1,0 +1,39 @@
+/*element selector */
+p{
+    
+    font-size: 18px;
+    font-family: Arial;
+    color: #00695c;
+
+}
+
+/*class selector */
+.navigation {
+background-color: lightgray;
+padding: 15px;
+}
+
+/* id selector  */
+#name {
+text-align: center;
+color: #1b5e20;
+}
+/* attribute selector */
+a[href] {
+color: orange;
+}
+
+/* pseudo selector */
+.contact:hover{
+background-color: blue;
+color: white;
+}
+
+/* Additional button styling */
+.contact{
+background-color: green;
+color: white;
+padding: 10px 20px;
+border: none;
+cursor: pointer;
+}
