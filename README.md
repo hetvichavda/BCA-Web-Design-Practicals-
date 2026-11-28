@@ -54,6 +54,7 @@ BCA Student
 - Create Name, Email and Phone Number fields.
 - Use the `required` attribute.
 - Validate the registration form using JavaScript.
+- 
 
 - **Practical 5: Debugging Techniques**
 - Open an existing HTML/JavaScript program.
